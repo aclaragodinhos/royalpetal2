@@ -1,0 +1,868 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Royal Petal – A floricultura boutique que transforma sentimentos em flores. Arranjos artesanais exclusivos entregues com elegância e amor." />
+  <title>Royal Petal – Floricultura Boutique</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ===================== HEADER / NAV ===================== -->
+  <header class="site-header" id="site-header">
+    <nav class="navbar container">
+      <button class="hamburger" id="hamburger" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <a href="#home" class="logo">
+        <span class="logo-icon">✦</span>
+        <span class="logo-text">Royal Petal</span>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active">Início</a></li>
+        <li><a href="#shop" class="nav-link">Loja</a></li>
+        <li><a href="#subscription" class="nav-link">Assinatura</a></li>
+        <li><a href="#blog" class="nav-link">Cuidados</a></li>
+        <li><a href="#about" class="nav-link">Sobre Nós</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Alternar tema">
+          <i class="fas fa-sun" id="theme-icon"></i>
+        </button>
+        <button class="btn-icon" id="search-btn" aria-label="Buscar">
+          <i class="fas fa-search"></i>
+        </button>
+        <button class="btn-icon cart-btn" id="cart-btn" aria-label="Carrinho">
+          <i class="fas fa-shopping-bag"></i>
+          <span class="cart-count" id="cart-count">0</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Mobile Sidebar -->
+  <div class="sidebar-overlay" id="sidebar-overlay"></div>
+  <aside class="sidebar" id="sidebar">
+    <button class="sidebar-close" id="sidebar-close" aria-label="Fechar menu">
+      <i class="fas fa-times"></i>
+    </button>
+    <div class="sidebar-logo">✦ Royal Petal</div>
+    <ul class="sidebar-links">
+      <li><a href="#home" class="sidebar-link"><i class="fas fa-home"></i> Início</a></li>
+      <li><a href="#shop" class="sidebar-link"><i class="fas fa-store"></i> Loja</a></li>
+      <li><a href="#subscription" class="sidebar-link"><i class="fas fa-leaf"></i> Assinatura Floral</a></li>
+      <li><a href="#blog" class="sidebar-link"><i class="fas fa-book-open"></i> Cuidados com Flores</a></li>
+      <li><a href="#about" class="sidebar-link"><i class="fas fa-heart"></i> Sobre Nós</a></li>
+    </ul>
+    <div class="sidebar-footer">
+      <p>Siga-nos</p>
+      <div class="sidebar-social">
+        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest"></i></a>
+        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+      </div>
+    </div>
+  </aside>
+
+  <!-- ===================== SEARCH OVERLAY ===================== -->
+  <div class="search-overlay" id="search-overlay">
+    <div class="search-container">
+      <input type="text" id="search-input" placeholder="Buscar arranjos, flores, ocasiões..." class="search-field" />
+      <button class="search-close" id="search-close" aria-label="Fechar busca"><i class="fas fa-times"></i></button>
+    </div>
+  </div>
+
+  <main>
+
+    <!-- ===================== SECTION: HOME / HERO ===================== -->
+    <section class="hero" id="home">
+      <div class="hero-media">
+        <img src="Arranjo floral suspenso e vibrante.png"
+          alt="Arranjo floral de rosas rosadas da Royal Petal" class="hero-img" loading="eager" />
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="hero-content container">
+        <div class="hero-badge">
+          <span>✦ Boutique Floral</span>
+        </div>
+        <h1 class="hero-title">
+          Onde cada pétala<br />
+          <em>conta uma história</em>
+        </h1>
+        <p class="hero-subtitle">Arranjos artesanais criados com amor, entregues com elegância. Porque alguns momentos
+          merecem ser eternizados em flores.</p>
+        <div class="hero-cta">
+          <a href="#shop" class="btn btn-primary">Explorar Coleção</a>
+          <a href="#subscription" class="btn btn-outline">Assinatura Floral</a>
+        </div>
+      </div>
+
+      <div class="hero-scroll">
+        <span>Rolar</span>
+        <i class="fas fa-arrow-down"></i>
+      </div>
+    </section>
+
+    <!-- ===================== SECTION: MARQUEE ===================== -->
+    <div class="marquee-strip">
+      <div class="marquee-track">
+        <span>✦ Entrega no mesmo dia</span>
+        <span>✦ Arranjos artesanais exclusivos</span>
+        <span>✦ Flores selecionadas à mão</span>
+        <span>✦ Embalagem premium</span>
+        <span>✦ Personalização de cartões</span>
+        <span>✦ Assinatura semanal e mensal</span>
+        <span>✦ Entrega no mesmo dia</span>
+        <span>✦ Arranjos artesanais exclusivos</span>
+        <span>✦ Flores selecionadas à mão</span>
+        <span>✦ Embalagem premium</span>
+        <span>✦ Personalização de cartões</span>
+        <span>✦ Assinatura semanal e mensal</span>
+      </div>
+    </div>
+
+    <!-- ===================== SECTION: BEST SELLERS ===================== -->
+    <section class="section" id="bestsellers">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Mais Amadas</span>
+          <h2 class="section-title">Best Sellers</h2>
+          <p class="section-subtitle">Os arranjos que roubaram corações — e continuam encantando.</p>
+        </div>
+
+        <div class="products-grid" id="bestsellers-grid">
+          <!-- Preenchido via JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SECTION: FEATURES ===================== -->
+    <section class="features-section">
+      <div class="container">
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon"><i class="fas fa-truck"></i></div>
+            <h3>Entrega Expressa</h3>
+            <p>Receba suas flores no mesmo dia em toda a cidade, frescas e perfumadas.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon"><i class="fas fa-cut"></i></div>
+            <h3>Artesanal</h3>
+            <p>Cada arranjo é criado à mão por nossas floristas especializadas.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon"><i class="fas fa-envelope-open-text"></i></div>
+            <h3>Cartão Personalizado</h3>
+            <p>Adicione uma mensagem com sua assinatura para tornar o presente único.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon"><i class="fas fa-seedling"></i></div>
+            <h3>Flores Frescas</h3>
+            <p>Selecionamos apenas flores da melhor qualidade, colhidas diariamente.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SECTION: SHOP ===================== -->
+    <section class="section" id="shop">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Descubra</span>
+          <h2 class="section-title">Nossa Loja</h2>
+          <p class="section-subtitle">Encontre o arranjo perfeito para cada momento especial.</p>
+        </div>
+
+        <!-- Filtros -->
+        <div class="shop-filters">
+          <div class="filter-group">
+            <label class="filter-label"><i class="fas fa-heart"></i> Ocasião</label>
+            <div class="filter-pills" id="occasion-filters">
+              <button class="pill active" data-filter="occasion" data-value="all">Todas</button>
+              <button class="pill" data-filter="occasion" data-value="romance">Romance</button>
+              <button class="pill" data-filter="occasion" data-value="aniversario">Aniversário</button>
+              <button class="pill" data-filter="occasion" data-value="condolencias">Condolências</button>
+              <button class="pill" data-filter="occasion" data-value="comemoracao">Comemoração</button>
+            </div>
+          </div>
+          <div class="filter-group">
+            <label class="filter-label"><i class="fas fa-flower"></i> Tipo de Flor</label>
+            <div class="filter-pills" id="flower-filters">
+              <button class="pill active" data-filter="flower" data-value="all">Todas</button>
+              <button class="pill" data-filter="flower" data-value="rosas">Rosas</button>
+              <button class="pill" data-filter="flower" data-value="peonias">Peônias</button>
+              <button class="pill" data-filter="flower" data-value="orquideas">Orquídeas</button>
+              <button class="pill" data-filter="flower" data-value="mistas">Mistas</button>
+            </div>
+          </div>
+          <div class="filter-group">
+            <label class="filter-label"><i class="fas fa-tag"></i> Faixa de Preço</label>
+            <div class="filter-pills" id="price-filters">
+              <button class="pill active" data-filter="price" data-value="all">Todos</button>
+              <button class="pill" data-filter="price" data-value="0-150">Até R$150</button>
+              <button class="pill" data-filter="price" data-value="150-300">R$150–R$300</button>
+              <button class="pill" data-filter="price" data-value="300+">Acima de R$300</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="products-grid" id="shop-grid">
+          <!-- Preenchido via JS -->
+        </div>
+
+        <div class="load-more-wrapper">
+          <button class="btn btn-outline" id="load-more">Ver mais arranjos</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SECTION: SUBSCRIPTION ===================== -->
+    <section class="section subscription-section" id="subscription">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Exclusivo</span>
+          <h2 class="section-title">Assinatura Floral</h2>
+          <p class="section-subtitle">Flores frescas na porta da sua casa ou empresa, toda semana. Uma experiência de
+            beleza contínua.</p>
+        </div>
+
+        <div class="subscription-tabs">
+          <button class="sub-tab active" data-target="residential">🏠 Residencial</button>
+          <button class="sub-tab" data-target="corporate">🏢 Corporativo</button>
+        </div>
+
+        <div class="subscription-panels">
+          <div class="sub-panel active" id="residential">
+            <div class="plans-grid">
+              <div class="plan-card">
+                <div class="plan-badge">Semanal</div>
+                <h3 class="plan-name">Petite</h3>
+                <p class="plan-desc">Um buquê intimista para perfumar seus ambientes com delicadeza.</p>
+                <div class="plan-price">
+                  <span class="plan-value">R$149</span>
+                  <span class="plan-period">/semana</span>
+                </div>
+                <ul class="plan-features">
+                  <li><i class="fas fa-check"></i> 12 hastes selecionadas</li>
+                  <li><i class="fas fa-check"></i> Embalagem premium</li>
+                  <li><i class="fas fa-check"></i> Entrega toda semana</li>
+                  <li><i class="fas fa-check"></i> Troca de variedade mensal</li>
+                </ul>
+                <button class="btn btn-primary" onclick="openCheckout('Assinatura Petite Semanal', 149)">Assinar
+                  Agora</button>
+              </div>
+              <div class="plan-card featured">
+                <div class="plan-badge">Mais Popular</div>
+                <h3 class="plan-name">Luxe</h3>
+                <p class="plan-desc">A nossa assinatura completa, com arranjos grandes e diversificados.</p>
+                <div class="plan-price">
+                  <span class="plan-value">R$279</span>
+                  <span class="plan-period">/semana</span>
+                </div>
+                <ul class="plan-features">
+                  <li><i class="fas fa-check"></i> 25 hastes premium</li>
+                  <li><i class="fas fa-check"></i> Vaso de cerâmica incluso</li>
+                  <li><i class="fas fa-check"></i> Entrega toda semana</li>
+                  <li><i class="fas fa-check"></i> Consultora floral dedicada</li>
+                  <li><i class="fas fa-check"></i> Desconto em pedidos avulsos</li>
+                </ul>
+                <button class="btn btn-primary" onclick="openCheckout('Assinatura Luxe Semanal', 279)">Assinar
+                  Agora</button>
+              </div>
+              <div class="plan-card">
+                <div class="plan-badge">Mensal</div>
+                <h3 class="plan-name">Essencial</h3>
+                <p class="plan-desc">Elegância mensal com arranjos cuidadosamente selecionados.</p>
+                <div class="plan-price">
+                  <span class="plan-value">R$399</span>
+                  <span class="plan-period">/mês</span>
+                </div>
+                <ul class="plan-features">
+                  <li><i class="fas fa-check"></i> 2 arranjos por mês</li>
+                  <li><i class="fas fa-check"></i> Embalagem premium</li>
+                  <li><i class="fas fa-check"></i> Personalização de flores</li>
+                  <li><i class="fas fa-check"></i> Acesso à loja exclusiva</li>
+                </ul>
+                <button class="btn btn-primary" onclick="openCheckout('Assinatura Essencial Mensal', 399)">Assinar
+                  Agora</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="sub-panel" id="corporate">
+            <div class="plans-grid">
+              <div class="plan-card">
+                <div class="plan-badge">Semanal</div>
+                <h3 class="plan-name">Business</h3>
+                <p class="plan-desc">Transforme sua recepção em uma experiência memorável.</p>
+                <div class="plan-price">
+                  <span class="plan-value">R$499</span>
+                  <span class="plan-period">/semana</span>
+                </div>
+                <ul class="plan-features">
+                  <li><i class="fas fa-check"></i> 3 arranjos por semana</li>
+                  <li><i class="fas fa-check"></i> Vasos para escritório</li>
+                  <li><i class="fas fa-check"></i> Montagem no local</li>
+                  <li><i class="fas fa-check"></i> Nota fiscal</li>
+                </ul>
+                <button class="btn btn-primary"
+                  onclick="openCheckout('Assinatura Business Semanal', 499)">Contratar</button>
+              </div>
+              <div class="plan-card featured">
+                <div class="plan-badge">Mais Completo</div>
+                <h3 class="plan-name">Grand Luxe</h3>
+                <p class="plan-desc">Para empresas que entendem que o ambiente é parte da marca.</p>
+                <div class="plan-price">
+                  <span class="plan-value">R$1.290</span>
+                  <span class="plan-period">/semana</span>
+                </div>
+                <ul class="plan-features">
+                  <li><i class="fas fa-check"></i> Até 10 arranjos/semana</li>
+                  <li><i class="fas fa-check"></i> Florista dedicada ao espaço</li>
+                  <li><i class="fas fa-check"></i> Vasos e acessórios inclusos</li>
+                  <li><i class="fas fa-check"></i> Eventos e datas comemorativas</li>
+                  <li><i class="fas fa-check"></i> Account manager exclusivo</li>
+                </ul>
+                <button class="btn btn-primary"
+                  onclick="openCheckout('Assinatura Grand Luxe Semanal', 1290)">Contratar</button>
+              </div>
+              <div class="plan-card">
+                <div class="plan-badge">Mensal</div>
+                <h3 class="plan-name">Presença</h3>
+                <p class="plan-desc">Arranjos mensais para manter sua empresa sempre florida.</p>
+                <div class="plan-price">
+                  <span class="plan-value">R$799</span>
+                  <span class="plan-period">/mês</span>
+                </div>
+                <ul class="plan-features">
+                  <li><i class="fas fa-check"></i> 4 arranjos por mês</li>
+                  <li><i class="fas fa-check"></i> Montagem inclusa</li>
+                  <li><i class="fas fa-check"></i> Nota fiscal</li>
+                  <li><i class="fas fa-check"></i> Suporte prioritário</li>
+                </ul>
+                <button class="btn btn-primary"
+                  onclick="openCheckout('Assinatura Presença Mensal', 799)">Contratar</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SECTION: TESTIMONIALS ===================== -->
+    <section class="section testimonials-section" id="testimonials">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Depoimentos</span>
+          <h2 class="section-title">Amor em palavras</h2>
+          <p class="section-subtitle">O que nossas clientes dizem sobre cada arranjo.</p>
+        </div>
+
+        <div class="testimonials-carousel" id="testimonials-carousel">
+          <div class="testimonials-track" id="testimonials-track">
+            <div class="testimonial-card">
+              <div class="testimonial-stars">★★★★★</div>
+              <p class="testimonial-text">"As flores chegaram mais lindas do que eu imaginava. O aroma era incrível e
+                minha mãe ficou emocionada. A Royal Petal transformou um presente simples em uma memória eterna."</p>
+              <div class="testimonial-author">
+                <img src="https://i.pravatar.cc/60?img=47" alt="Ana Luiza" loading="lazy" />
+                <div>
+                  <strong>Ana Luiza M.</strong>
+                  <span>São Paulo, SP</span>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-card">
+              <div class="testimonial-stars">★★★★★</div>
+              <p class="testimonial-text">"Sou assinante do plano Luxe há 6 meses e não consigo mais imaginar minha sala
+                sem as flores da Royal Petal. Toda semana é uma surpresa diferente e igualmente deslumbrante."</p>
+              <div class="testimonial-author">
+                <img src="https://i.pravatar.cc/60?img=11" alt="Fernanda Costa" loading="lazy" />
+                <div>
+                  <strong>Fernanda Costa</strong>
+                  <span>Rio de Janeiro, RJ</span>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-card">
+              <div class="testimonial-stars">★★★★★</div>
+              <p class="testimonial-text">"Comprei roses para o pedido de casamento e o arranjo era simplesmente
+                perfeito. A embalagem, o cartão manuscrito, a atenção aos detalhes — tudo foi impecável. Recomendo com o
+                coração!"</p>
+              <div class="testimonial-author">
+                <img src="https://i.pravatar.cc/60?img=32" alt="Ricardo Alves" loading="lazy" />
+                <div>
+                  <strong>Ricardo Alves</strong>
+                  <span>Curitiba, PR</span>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-card">
+              <div class="testimonial-stars">★★★★★</div>
+              <p class="testimonial-text">"Nossa empresa assinou o plano corporativo e a diferença no ambiente foi
+                imediata. Os clientes comentam sempre sobre as flores. Vale cada centavo e a equipe é extremamente
+                profissional."</p>
+              <div class="testimonial-author">
+                <img src="https://i.pravatar.cc/60?img=56" alt="Camila Ferreira" loading="lazy" />
+                <div>
+                  <strong>Camila Ferreira</strong>
+                  <span>Belo Horizonte, MG</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="carousel-controls">
+            <button class="carousel-btn" id="prev-testimonial" aria-label="Anterior"><i
+                class="fas fa-chevron-left"></i></button>
+            <div class="carousel-dots" id="carousel-dots"></div>
+            <button class="carousel-btn" id="next-testimonial" aria-label="Próximo"><i
+                class="fas fa-chevron-right"></i></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SECTION: BLOG / CUIDADOS ===================== -->
+    <section class="section" id="blog">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Aprenda</span>
+          <h2 class="section-title">Cuidados com as Flores</h2>
+          <p class="section-subtitle">Dicas e segredos para que cada arranjo dure mais e encante mais.</p>
+        </div>
+
+        <div class="blog-grid">
+          <article class="blog-card blog-card--featured">
+            <div class="blog-img-wrap">
+              <img src="Gemini_Generated_Image_poodc8poodc8pood.png" alt="Como cuidar de rosas cortadas"
+                loading="lazy" class="blog-img" />
+            </div>
+            <div class="blog-content">
+              <span class="blog-tag">Rosas</span>
+              <h3 class="blog-title">O segredo para rosas que duram até 2 semanas</h3>
+              <p class="blog-excerpt">Aprenda os cuidados essenciais que farão suas rosas manterem a frescura e o
+                perfume por muito mais tempo do que você imagina.</p>
+              <a href="#" class="blog-link">Ler artigo <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </article>
+
+          <article class="blog-card">
+            <div class="blog-img-wrap">
+              <img src="Gemini_Generated_Image_rx7g5mrx7g5mrx7g.png"
+                alt="Arranjos florais para ambientes" loading="lazy" class="blog-img" />
+            </div>
+            <div class="blog-content">
+              <span class="blog-tag">Decoração</span>
+              <h3 class="blog-title">Como posicionar flores para valorizar qualquer ambiente</h3>
+              <a href="#" class="blog-link">Ler artigo <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </article>
+
+          <article class="blog-card">
+            <div class="blog-img-wrap">
+              <img src="Gemini_Generated_Image_1x2p1x1x2p1x1x2p.png" alt="Peônias cuidados"
+                loading="lazy" class="blog-img" />
+            </div>
+            <div class="blog-content">
+              <span class="blog-tag">Peônias</span>
+              <h3 class="blog-title">Peônias: a flor mais luxuosa e como cuidar dela</h3>
+              <a href="#" class="blog-link">Ler artigo <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </article>
+
+          <article class="blog-card">
+            <div class="blog-img-wrap">
+              <img src="Gemini_Generated_Image_pqvh5xpqvh5xpqvh.png"
+                alt="Flores e significados" loading="lazy" class="blog-img" />
+            </div>
+            <div class="blog-content">
+              <span class="blog-tag">Significados</span>
+              <h3 class="blog-title">O que cada flor representa: um guia completo</h3>
+              <a href="#" class="blog-link">Ler artigo <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SECTION: ABOUT ===================== -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-images">
+            <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80"
+              alt="Florista artesanal Royal Petal" loading="lazy" class="about-img about-img--main" />
+            <img src="https://images.unsplash.com/photo-1487530811015-780780169993?w=600&q=80"
+              alt="Flores sendo preparadas" loading="lazy" class="about-img about-img--secondary" />
+          </div>
+          <div class="about-content">
+            <span class="section-tag">Nossa História</span>
+            <h2 class="section-title">Flores criadas com alma, entregues com amor</h2>
+            <p>A Royal Petal nasceu de uma paixão — a de transformar flores em experiências inesquecíveis. Fundada em
+              2015 por Juliana Borges, florista apaixonada que aprendeu o ofício com sua avó nos jardins do interior de
+              Minas Gerais, a boutique carrega em cada arranjo décadas de tradição e sensibilidade artesanal.</p>
+            <p>Acreditamos que uma flor não é apenas uma flor. É uma declaração de amor, um pedido de desculpas, uma
+              celebração silenciosa, um abraço que atravessa distâncias. Por isso, cada bouquet é criado com intenção,
+              cuidado e a escolha cuidadosa de cada haste.</p>
+            <div class="about-stats">
+              <div class="stat">
+                <span class="stat-number">8+</span>
+                <span class="stat-label">Anos de história</span>
+              </div>
+              <div class="stat">
+                <span class="stat-number">12k+</span>
+                <span class="stat-label">Clientes encantados</span>
+              </div>
+              <div class="stat">
+                <span class="stat-number">500+</span>
+                <span class="stat-label">Arranjos exclusivos</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SECTION: NEWSLETTER ===================== -->
+    <section class="newsletter-section">
+      <div class="container">
+        <div class="newsletter-content">
+          <span class="section-tag">Newsletter</span>
+          <h2>Receba pétalas de inspiração</h2>
+          <p>Inscreva-se e receba dicas florais, lançamentos exclusivos e ofertas especiais diretamente no seu e-mail.
+          </p>
+          <form class="newsletter-form" id="newsletter-form">
+            <input type="email" placeholder="Seu melhor e-mail" class="newsletter-input" required
+              id="newsletter-email" />
+            <button type="submit" class="btn btn-primary">Inscrever-me</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">✦ Royal Petal</div>
+          <p>Transformando sentimentos em flores desde 2015. Cada arranjo, uma obra-prima artesanal.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+            <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+          </div>
+        </div>
+        <div class="footer-links-col">
+          <h4>Navegação</h4>
+          <ul>
+            <li><a href="#home">Início</a></li>
+            <li><a href="#shop">Loja</a></li>
+            <li><a href="#subscription">Assinatura Floral</a></li>
+            <li><a href="#blog">Cuidados com Flores</a></li>
+            <li><a href="#about">Sobre Nós</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-col">
+          <h4>Atendimento</h4>
+          <ul>
+            <li><a href="#">Meu Pedido</a></li>
+            <li><a href="#">Política de Entrega</a></li>
+            <li><a href="#">Trocas e Devoluções</a></li>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Contato</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Fale Conosco</h4>
+          <p><i class="fas fa-phone"></i> (11) 99999-0000</p>
+          <p><i class="fas fa-envelope"></i> oi@royalpetal.com.br</p>
+          <p><i class="fas fa-map-marker-alt"></i> Jardins, São Paulo – SP</p>
+          <p class="footer-hours"><i class="fas fa-clock"></i> Seg–Sáb: 8h às 20h</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Royal Petal. Todos os direitos reservados. Feito com <i class="fas fa-heart"></i> em São Paulo.</p>
+        <div class="footer-payments">
+          <i class="fab fa-cc-visa" title="Visa"></i>
+          <i class="fab fa-cc-mastercard" title="Mastercard"></i>
+          <i class="fab fa-cc-amex" title="Amex"></i>
+          <i class="fab fa-pix" title="Pix"></i>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== PRODUCT MODAL ===================== -->
+  <div class="modal-overlay" id="product-modal-overlay">
+    <div class="modal product-modal" id="product-modal">
+      <button class="modal-close" id="modal-close" aria-label="Fechar"><i class="fas fa-times"></i></button>
+      <div class="modal-body">
+        <div class="modal-gallery">
+          <img src="" alt="" id="modal-img" class="modal-main-img" loading="lazy" />
+          <div class="modal-thumbs" id="modal-thumbs"></div>
+        </div>
+        <div class="modal-info">
+          <span class="modal-tag" id="modal-tag"></span>
+          <h2 class="modal-title" id="modal-title"></h2>
+          <p class="modal-description" id="modal-description"></p>
+          <div class="modal-price" id="modal-price"></div>
+
+          <div class="modal-form">
+            <div class="form-group">
+              <label for="delivery-date"><i class="fas fa-calendar"></i> Data de Entrega</label>
+              <input type="date" id="delivery-date" class="form-input" />
+            </div>
+            <div class="form-group">
+              <label for="card-message"><i class="fas fa-pen-nib"></i> Mensagem do Cartão</label>
+              <textarea id="card-message" class="form-input form-textarea"
+                placeholder="Escreva uma mensagem especial para acompanhar o arranjo..." rows="3"
+                maxlength="200"></textarea>
+              <span class="char-count" id="char-count">0/200</span>
+            </div>
+            <div class="form-group">
+              <label for="qty"><i class="fas fa-sort-numeric-up"></i> Quantidade</label>
+              <div class="qty-control">
+                <button class="qty-btn" id="qty-minus" aria-label="Diminuir">−</button>
+                <input type="number" id="qty" class="qty-input" value="1" min="1" max="10" readonly />
+                <button class="qty-btn" id="qty-plus" aria-label="Aumentar">+</button>
+              </div>
+            </div>
+          </div>
+
+          <button class="btn btn-primary btn-full" id="add-to-cart-modal">
+            <i class="fas fa-shopping-bag"></i> Adicionar ao Carrinho
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== CART SIDEBAR ===================== -->
+  <div class="cart-overlay" id="cart-overlay"></div>
+  <aside class="cart-sidebar" id="cart-sidebar">
+    <div class="cart-header">
+      <h3>Meu Carrinho</h3>
+      <button class="cart-close-btn" id="cart-close-btn" aria-label="Fechar carrinho"><i
+          class="fas fa-times"></i></button>
+    </div>
+    <div class="cart-items" id="cart-items-list">
+      <div class="cart-empty" id="cart-empty">
+        <i class="fas fa-shopping-bag"></i>
+        <p>Seu carrinho está vazio</p>
+        <a href="#shop" class="btn btn-primary" id="cart-shop-link">Explorar Loja</a>
+      </div>
+    </div>
+    <div class="cart-footer" id="cart-footer" style="display:none">
+      <div class="cart-summary">
+        <div class="cart-row">
+          <span>Subtotal</span>
+          <span id="cart-subtotal">R$0,00</span>
+        </div>
+        <div class="cart-row">
+          <span>Frete</span>
+          <span id="cart-shipping">Calcular</span>
+        </div>
+      </div>
+      <div class="cep-calc">
+        <input type="text" id="cep-input" placeholder="Informe seu CEP" class="form-input" maxlength="9" />
+        <button class="btn btn-outline" id="calc-cep-btn">Calcular</button>
+      </div>
+      <div class="cart-total-row">
+        <span>Total</span>
+        <span id="cart-total">R$0,00</span>
+      </div>
+      <button class="btn btn-primary btn-full" id="checkout-btn">
+        <i class="fas fa-lock"></i> Finalizar Compra
+      </button>
+    </div>
+  </aside>
+
+  <!-- ===================== CHECKOUT MODAL ===================== -->
+  <div class="modal-overlay" id="checkout-overlay">
+    <div class="modal checkout-modal" id="checkout-modal">
+      <button class="modal-close" id="checkout-modal-close"><i class="fas fa-times"></i></button>
+      <div class="checkout-steps">
+        <div class="step active" data-step="1">1. Dados</div>
+        <div class="step-divider"></div>
+        <div class="step" data-step="2">2. Entrega</div>
+        <div class="step-divider"></div>
+        <div class="step" data-step="3">3. Pagamento</div>
+      </div>
+
+      <div class="checkout-content">
+        <!-- Step 1 -->
+        <div class="checkout-step-panel active" id="checkout-step-1">
+          <h3>Seus Dados</h3>
+          <div class="checkout-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label>Nome completo</label>
+                <input type="text" class="form-input" placeholder="Seu nome" id="checkout-name" />
+              </div>
+              <div class="form-group">
+                <label>E-mail</label>
+                <input type="email" class="form-input" placeholder="seu@email.com" id="checkout-email" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Telefone / WhatsApp</label>
+              <input type="tel" class="form-input" placeholder="(11) 98765-4321" id="checkout-phone" />
+            </div>
+          </div>
+          <button class="btn btn-primary btn-next" data-next="2">Continuar <i class="fas fa-arrow-right"></i></button>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="checkout-step-panel" id="checkout-step-2">
+          <h3>Entrega</h3>
+          <div class="checkout-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label>CEP</label>
+                <input type="text" class="form-input" placeholder="00000-000" id="checkout-cep" maxlength="9" />
+              </div>
+              <div class="form-group">
+                <label>Data de Entrega</label>
+                <input type="date" class="form-input" id="checkout-date" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Endereço</label>
+              <input type="text" class="form-input" placeholder="Rua, número" id="checkout-address" />
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label>Complemento</label>
+                <input type="text" class="form-input" placeholder="Apto, bloco" id="checkout-complement" />
+              </div>
+              <div class="form-group">
+                <label>Bairro</label>
+                <input type="text" class="form-input" placeholder="Bairro" id="checkout-neighborhood" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Mensagem do Cartão</label>
+              <textarea class="form-input form-textarea" rows="2" placeholder="Uma mensagem especial..."
+                id="checkout-card-msg"></textarea>
+            </div>
+          </div>
+          <div class="checkout-nav">
+            <button class="btn btn-outline btn-back" data-prev="1"><i class="fas fa-arrow-left"></i> Voltar</button>
+            <button class="btn btn-primary btn-next" data-next="3">Continuar <i class="fas fa-arrow-right"></i></button>
+          </div>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="checkout-step-panel" id="checkout-step-3">
+          <h3>Pagamento</h3>
+          <div class="payment-methods">
+            <div class="payment-option active" data-method="pix">
+              <div class="payment-icon"><i class="fab fa-pix"></i></div>
+              <span>PIX</span>
+              <small>5% de desconto</small>
+            </div>
+            <div class="payment-option" data-method="credit">
+              <div class="payment-icon"><i class="fas fa-credit-card"></i></div>
+              <span>Cartão de Crédito</span>
+              <small>Até 6x sem juros</small>
+            </div>
+            <div class="payment-option" data-method="boleto">
+              <div class="payment-icon"><i class="fas fa-barcode"></i></div>
+              <span>Boleto</span>
+              <small>Vence em 3 dias</small>
+            </div>
+          </div>
+          <div class="order-summary-mini">
+            <h4>Resumo do Pedido</h4>
+            <div id="checkout-order-summary"></div>
+            <div class="order-total-row">
+              <strong>Total</strong>
+              <strong id="checkout-total-display">R$0,00</strong>
+            </div>
+          </div>
+          <div class="checkout-nav">
+            <button class="btn btn-outline btn-back" data-prev="2"><i class="fas fa-arrow-left"></i> Voltar</button>
+            <button class="btn btn-primary" id="finish-order-btn"><i class="fas fa-lock"></i> Confirmar Pedido</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== SUCCESS MODAL ===================== -->
+  <div class="modal-overlay" id="success-overlay">
+    <div class="modal success-modal" id="success-modal">
+      <div class="success-icon"><i class="fas fa-check-circle"></i></div>
+      <h2>Pedido confirmado!</h2>
+      <p>Obrigada por escolher a Royal Petal. Suas flores estão sendo preparadas com muito carinho e chegarão até você
+        em breve. 🌸</p>
+      <button class="btn btn-primary" id="success-close-btn">Voltar à Loja</button>
+    </div>
+  </div>
+
+  <!-- ===================== CHATBOT ===================== -->
+  <div class="chatbot-container" id="chatbot-container">
+    <div class="chatbot-header" id="chatbot-header">
+      <div class="chatbot-avatar"><i class="fas fa-leaf"></i></div>
+      <div>
+        <strong>Sommelier de Flores</strong>
+        <small>Online agora</small>
+      </div>
+      <button class="chatbot-toggle-btn" id="chatbot-toggle" aria-label="Fechar chat">
+        <i class="fas fa-chevron-down"></i>
+      </button>
+    </div>
+    <div class="chatbot-body" id="chatbot-body">
+      <div class="chatbot-messages" id="chatbot-messages">
+        <div class="chat-msg bot">
+          <div class="chat-bubble">
+            Olá, querida! 🌸 Sou a Flora, sua Sommelière de Flores. Posso te ajudar a encontrar o arranjo perfeito para
+            cada momento. Me conta: qual é a ocasião especial?
+          </div>
+        </div>
+      </div>
+      <div class="chatbot-quick-replies" id="chatbot-quick-replies">
+        <button class="quick-reply" data-reply="romance">💕 Romantismo</button>
+        <button class="quick-reply" data-reply="aniversario">🎂 Aniversário</button>
+        <button class="quick-reply" data-reply="condolencias">🕊️ Condolências</button>
+        <button class="quick-reply" data-reply="decoracao">🏡 Decoração</button>
+      </div>
+      <div class="chatbot-input-area">
+        <input type="text" class="chatbot-input" id="chatbot-input" placeholder="Escreva aqui..." />
+        <button class="chatbot-send" id="chatbot-send" aria-label="Enviar"><i class="fas fa-paper-plane"></i></button>
+      </div>
+    </div>
+  </div>
+  <button class="chatbot-fab" id="chatbot-fab" aria-label="Abrir chat de ajuda">
+    <i class="fas fa-leaf"></i>
+    <span class="chatbot-fab-label">Sommelier de Flores</span>
+  </button>
+
+  <script src="PRODUCTS.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>

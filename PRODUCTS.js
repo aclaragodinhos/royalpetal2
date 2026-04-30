@@ -1,0 +1,121 @@
+/* ============================================================
+   ROYAL PETAL – script.js
+   ============================================================ */
+'use strict';
+/* -------------------- PRODUCTS DATA -------------------- */
+const PRODUCTS = [
+    {
+        id: 1,
+        name: 'Encanto em Rosas',
+        tag: 'Best Seller',
+        occasion: 'romance',
+        flower: 'rosas',
+        price: 189,
+        badge: 'Best Seller',
+        img: 'Gemini_Generated_Image_jqpjddjqpjddjqpj.png',
+        imgs: [
+            'Gemini_Generated_Image_wck17swck17swck1.png',
+            'Gemini_Generated_Image_k0u54nk0u54nk0u5 (1).png',
+        ],
+        description: 'Um arranjo de rosas vermelhas e rosadas cuidadosamente selecionadas, envoltas em papel kraft premium com fita de seda. O perfume delicado transforma qualquer ambiente em um poema vivo.',
+    },
+    {
+        id: 2,
+        name: 'Sonho de Peônias',
+        tag: 'Destaque',
+        occasion: 'aniversario',
+        flower: 'peonias',
+        price: 259,
+        badge: 'Exclusivo',
+        img: 'Gemini_Generated_Image_q82kcaq82kcaq82k (1).png',
+        imgs: [
+            'Gemini_Generated_Image_x0581x0581x0581x.png',
+            'Gemini_Generated_Image_jjts5vjjts5vjjts.png',
+        ],
+        description: 'Peônias cor de rosa vibrante, a flor mais romanticamente luxuosa que existe. Cada pétala é uma declaração de afeto pleno. Disponível sazonalmente.',
+    },
+    {
+        id: 3,
+        name: 'Jardim Suspenso',
+        tag: 'Popular',
+        occasion: 'comemoracao',
+        flower: 'mistas',
+        price: 219,
+        badge: 'Novo',
+        img: 'Gemini_Generated_Image_21jund21jund21ju.png',
+        imgs: [
+            'Gemini_Generated_Image_35rat735rat735ra.png',
+        ],
+        description: 'Uma composição vibrante de flores mistas sazonais — tulipas, ranúnculos e eucalipto — que celebra a beleza efêmera e encantadora da natureza.',
+    },
+    {
+        id: 4,
+        name: 'Serenidade Branca',
+        tag: 'Condolências',
+        occasion: 'condolencias',
+        flower: 'mistas',
+        price: 245,
+        badge: null,
+        img: 'Gemini_Generated_Image_p4x8p9p4x8p9p4x8.png',
+        imgs: [
+            'Gemini_Generated_Image_pplsxcpplsxcppls (1).png',
+        ],
+        description: 'Arranjo em tons puros de branco e verde — lírios, crisântemos e folhagens nobres — para momentos que pedem silêncio, respeito e amparo.',
+    },
+    {
+        id: 5,
+        name: 'Orquídea Imperial',
+        tag: 'Luxo',
+        occasion: 'romance',
+        flower: 'orquideas',
+        price: 349,
+        badge: 'Premium',
+        img: 'Gemini_Generated_Image_pf25topf25topf25.png',
+        imgs: [
+            'Gemini_Generated_Image_pf25topf25topf25.png',
+        ],
+        description: 'Orquídeas Phalaenopsis em vaso de cerâmica artesanal. Uma presença majestosa que permanece por semanas, trazendo elegância sem igual a qualquer ambiente.',
+    },
+    {
+        id: 6,
+        name: 'Romance em Cor',
+        tag: 'Romance',
+        occasion: 'romance',
+        flower: 'rosas',
+        price: 139,
+        badge: 'Novo',
+        img: 'Gemini_Generated_Image_wbr0blwbr0blwbr0.png',
+        imgs: [
+            'Gemini_Generated_Image_vyyenxvyyenxvyye.png',
+        ],
+        description: 'Um buquê intimista de rosas rosas e lavanda aromática, ideal para um gesto de carinho espontâneo e sincero.',
+    },
+    {
+        id: 7,
+        name: 'Bouquet Clássico',
+        tag: 'Aniversário',
+        occasion: 'aniversario',
+        flower: 'mistas',
+        price: 179,
+        badge: null,
+        img: 'Gemini_Generated_Image_is0ybiis0ybiis0y.png',
+        imgs: [
+            'Gemini_Generated_Image_qctwwyqctwwyqctw.png',
+        ],
+        description: 'A combinação clássica e atemporal: rosas, alstroemérias e gipsófilas, sempre elegante para celebrar aniversários com muito estilo.',
+    },
+    {
+        id: 8,
+        name: 'Floral Primavera',
+        tag: 'Comemoração',
+        occasion: 'comemoracao',
+        flower: 'mistas',
+        price: 165,
+        badge: null,
+        img: 'Gemini_Generated_Image_9rylxa9rylxa9ryl.png',
+        imgs: [
+            'Gemini_Generated_Image_2wz57s2wz57s2wz5.png',
+        ],
+        description: 'Flores que evocam a chegada da primavera: girassóis, margaridas e ramos de maçã, cheios de alegria e cor.',
+    },
+];
